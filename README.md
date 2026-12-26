@@ -18,8 +18,8 @@ I'm interested in using data, technology and business analysis to solve real-wor
 ### [Olist — E-commerce Business Analytics](https://github.com/sejych30/ecommerce-performance-analytics)
 Analysed 99,441 order records with SQL and Python, validating R$15.42M in delivered-order payments and identifying a 2.02-point customer review gap between on-time and late deliveries. Developed an analytical dashboard and business recommendations for improving fulfilment reliability.
 
-### DesignIQ — Digital Design Insights
-Developed an interactive Tableau dashboard using approximately 115,000 synthetic activity records to analyse product engagement and usage patterns.
+### [DesignIQ — Design Analytics & Recommendation System](https://github.com/sejych30/designiq-design-analytics)
+Built a product analytics and decision-support proof of concept using 3,000 synthetic design records, Python, SQL and three Tableau dashboards. Developed rule-based quality flags and prioritised 677 high-priority design recommendations; prototyped local OCR-based image feedback.
 
 ### Logistics Predictive Analytics
 Developed a machine learning prediction workflow during my Information Systems and IT internship to support operational planning.
