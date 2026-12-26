@@ -15,8 +15,8 @@ I'm interested in using data, technology and business analysis to solve real-wor
 
 ## Selected Projects
 
-### Olist E-commerce Business Analytics
-Analysed over 96,000 e-commerce orders to evaluate sales performance, customer satisfaction and delivery reliability.
+### [Olist — E-commerce Business Analytics](https://github.com/sejych30/ecommerce-performance-analytics)
+Analysed 99,441 order records with SQL and Python, validating R$15.42M in delivered-order payments and identifying a 2.02-point customer review gap between on-time and late deliveries. Developed an analytical dashboard and business recommendations for improving fulfilment reliability.
 
 ### DesignIQ — Digital Design Insights
 Developed an interactive Tableau dashboard using approximately 115,000 synthetic activity records to analyse product engagement and usage patterns.
