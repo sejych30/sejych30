@@ -21,8 +21,8 @@ Analysed 99,441 order records with SQL and Python, validating R$15.42M in delive
 ### [DesignIQ — Design Analytics & Recommendation System](https://github.com/sejych30/designiq-design-analytics)
 Built a product analytics and decision-support proof of concept using 3,000 synthetic design records, Python, SQL and three Tableau dashboards. Developed rule-based quality flags and prioritised 677 high-priority design recommendations; prototyped local OCR-based image feedback.
 
-### Logistics Predictive Analytics
-Developed a machine learning prediction workflow during my Information Systems and IT internship to support operational planning.
+### [Logistics Predictive Analytics — Machine Learning & Cloud Integration](https://github.com/sejych30/logistics-predictive-analytics)
+Independently developed a regression-based duration prediction prototype during an information systems internship, using SQL, ML.NET, C# and Azure. Contributed to test-environment integration and data-quality assessment; published an anonymised, documentation-only case study.
 
 ### Digital Health Information Systems
 Designed a digital health application concept, including user requirements, system workflows and Figma prototypes.
